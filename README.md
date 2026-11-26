@@ -1,7 +1,10 @@
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Klowor2002/best-flight-game-20261126-0057/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Klowor2002/best-flight-game-20261126-0057/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+
 # Skyward Sortie — a cockpit flight game
 
-An original browser flight game built for make.fun's *best flight game*
-bounty. You sit in the cockpit of the little high-wing **Kestrel K-2** over
+An original browser flight game built for [make.fun's *best flight game* bounty](https://make.fun/bounty/best-flight-game-20261126-0057). You sit in the cockpit of the little high-wing **Kestrel K-2** over
 the patchwork valleys of the fictional **Aveline Coast**: nose, spinning
 propeller and wing tips in frame, a lit instrument panel under your hands,
 and a runway, sky rings or a lighthouse beacon waiting ahead.
