@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyward Sortie — Kestrel K-2 Flight Game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #101820;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+    aspect-ratio: 1280 / 800;
+    position: relative;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.65);
+  }
+  canvas {
+    display: block; width: 100%; height: 100%;
+    background: #79a6d8;
+    cursor: crosshair;
+    image-rendering: auto;
+  }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="Skyward Sortie: fly the Kestrel K-2 with throttle, pitch and bank, land on the runway, thread the sky rings and reach the coast beacon"></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="src/config.js"></script>
+<script src="src/random.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/missions.js"></script>
+<script src="src/terrain.js"></script>
+<script src="src/flight.js"></script>
+<script src="src/input.js"></script>
+<script src="src/render.js"></script>
+<script src="src/cockpit.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
